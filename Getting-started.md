@@ -1,8 +1,4 @@
-# Getting started
-
-Find out all about the basic concepts!
-
-## Presets
+# Presets
 
 A "preset" is a section in `Blocklist.yml` describing how a block should be treated when broken - its drops, what it gets replaced with, what it regenerates into, etc.
 
@@ -19,7 +15,7 @@ mine_diamond:
 
 More about presets [here](https://github.com/Wertik/BlockRegen/wiki/Presets)!
 
-## Regions
+# Regions
 
 A region is an area in which blocks are regenerated according to presets. They are enabled through the `Enable-Regions` section in `Settings.yml`. Otherwise blocks are regenerated in whole worlds according to the `worlds` option.
 
