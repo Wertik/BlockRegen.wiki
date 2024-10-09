@@ -1,4 +1,6 @@
-## General
+_\*_ Permission `blockregen.admin` allows all of the command permissions.
+
+# General
 
 | Command | Description | Permission |
 | -- | -- | -- |
@@ -9,7 +11,7 @@
 | /blockregen tools | Receive configuration tools into your inventory | `blockregen.tools` |
 | /blockregen regen (-p <preset>) (-r <region>) (-w <world>) | Regenerate blocks that correspond to supplied flags. | `blockregen.regen` |
 
-## Regions
+# Regions
 
 | Command | Description | Permission |
 | -- | -- | -- |
@@ -22,12 +24,10 @@
 | /blockregen region copy <region-from> <region-to> | Copy presets from a region to another one. | `blockregen.region` |
 | /blockregen region delete <region> | Delete a region. | `blockregen.region` |
 
-## Events
+# Events
 
 | Command | Description | Permission |
 | -- | -- | -- |
 | /blockregen events | List events and their status. | `blockregen.events` |
 | /blockregen events activate <event> | Activate an event. | `blockregen.events` |
 | /blockregen events deactivate <event> | De-activate an event. | `blockregen.events` |
-
-Permission `blockregen.admin` allows all of the command permissions.
