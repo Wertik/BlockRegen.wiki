@@ -14,13 +14,17 @@ Blocks:
 
 ## Options for presets
 
-Options denoted with `*` are required.
+Most options are optional (**\*** required), otherwise defaults are used. At least one option has to be specified due to the nature of the YAML parser.
 
-### target-material
+### `target-material`*
 
 The material of the block to regenerate, multiple presets can target the same material. That allows us to define different presets in more regions for the same block.
 
 The value has to be a valid block material.
+
+```yml
+target-material: DIAMOND_ORE
+```
 
 The name of the section can be used to define this property instead. However that removes the option to define multiple presets with the same target material.
 
@@ -33,48 +37,152 @@ Blocks:
 ```
 *a preset that regenerated diamond ore through stone after 10 seconds and drops the default drops*
 
-### replace-block*
+### `replace-block`
 
 The material to replace the block with when regenerating.
 ```yml
 replace-block: STONE
 ```
 
+Default: `AIR`
+
 [Supports dynamic materials](#dynamic-materials)
 
-### regen-delay*
+### `regen-delay`
 
 The time in seconds after which the block should be regenerated into the `regenerate-into` material specified.
 ```yml
 regen-delay: 10
 ```
 
+Default: `3`
+
 [Supports dynamic amount](#dynamic-amount)
 
-### regenerate-into
+### `regenerate-into`
 
 Block material to regenerate the block into after the regeneration period specified by `regen-delay` has ended.
 
+Default: value of `target-material`
+
 [Supports dynamic materials](#dynamic-materials)
 
-### money
+### `money`
 
 Vault money reward the player should be given when breaking the block.
 
-### console-commands
+### `console-commands`
 
 Console commands to be fired when this block is broken.
 
 [Supports placeholders](#placeholders)
 
-### player-commands
+### `player-commands`
 
 Player commands to be fired when this block is broken.
 
 [Supports placeholders](#placeholders)
 
--- WIP --
-More options missing, check out the default [Blocklist.yml](https://github.com/Wertik/BlockRegen/blob/master/blockregen-plugin/src/main/resources/Blocklist.yml)
+### `tool-required`
+
+A list of tool materials this block can be broken with.
+
+You can supply multiple different materials seperated by a comma.
+
+```yml
+tool-required: DIAMOND_PICKAXE, IRON_PICKAXE
+```
+*the player would have to have a diamond or an iron pickaxe*
+
+### `enchant-required`
+
+List of enchantments the tool is required to have in order to be allowed to break the block.
+
+Multiple enchants with levels separated by a comma.
+
+```yml
+enchants-required: FORTUNE;2, MENDING
+```
+*a player would have to have a tool with fortune 2 and mending*
+
+### `jobs-check`
+
+A list of job levels required in order to break this block.
+
+Requires Jobs Reborn installed.
+
+```yml
+jobs-check: Farmer;2
+```
+
+### `particles`
+
+Particle to display when the block is broken.
+
+Valid options: `flame_crown`, `witch_spell`, `fireworks`
+
+```yml
+particles: flame_crown
+```
+
+### `sound`
+
+Sound to play when the block is broken.
+
+Valid options [here](https://github.com/CryptoMorin/XSeries/blob/master/src/main/java/com/cryptomorin/xseries/XSound.java#L63).
+
+```yml
+sound: AMBIENT_UNDERWATER_ENTER
+```
+
+### `natural-break`
+
+When enabled, the usual drops and experience are dropped when the block is broken.
+
+Default: `true`
+
+### `drop-naturally`
+
+When disabled (false), attempts to place block drops directly into the players inventory. If it's full, drops it on the ground as usual.
+
+When enabled, drops the items from the block as normal.
+
+Default: `true`
+
+### `drop-item`
+
+Items that should drop from the block whene it's broken.
+
+```yml
+drop-item:
+  material: DIAMOND
+  name: "&3Special diamond"
+  amount: 1-3
+  lores:
+    - ""
+    - "&7Mined by &a%player%"
+    - ""
+```
+*drop 1 to 3 diamonds with a special name and lore*
+
+Multiple items can be supplied.
+
+```yml
+drop-item:
+  diamond:
+    material: DIAMOND
+    name: "&3Special diamond"
+    amount: 1-3
+    lores:
+      - ""
+      - "&7Mined by &a%player%"
+      - ""
+  stone:
+    material: STONE
+```
+*drop 1 to 3 special diamonds along with a stone*
+
+[More about drops](#drops)
 
 ## General features
 
@@ -111,3 +219,93 @@ Some placeholders are provided be default.
 
 PlaceholderAPI placeholders are supported when the plugin is installed.
 
+### Drops
+
+Options common for all drops.
+
+#### `material`
+The material of the dropped item.
+
+#### `amount`
+Amount of the item to drop.
+
+[Supports dynamic amount](#dynamic-amount)
+
+#### `custom-model-data`
+Custom model data, works on versions above 1.14.
+
+#### `name`
+Custom name, [supports placeholders](#placeholders), colors and hex (through the [console format](https://alonsoaliaga.github.io/generator/)).
+
+```yml
+name: "§x§d§6§6§e§0§1Sand"
+```
+
+#### `lores`
+Custom lore, a list of lines, [supports placeholders](#placeholders), colors and hex (through the [console format](https://alonsoaliaga.github.io/generator/)).
+
+```yml
+lores:
+  - "§x§d§6§6§e§0§1Sand"
+```
+
+#### `enchants`
+Enchantments to apply to the item. A list of enchants with their levels seperated by a colon.
+
+```yml
+enchants:
+  - FORTUNE:2
+  - UNBREAKING:2
+```
+
+#### `flags`
+Item flags to apply to the item. Find options [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
+
+```yml
+flags:
+  - HIDE_ENCHANTS
+```
+
+#### `drop-naturally`
+Whether to add the item into the players inventory directly. This option overrides setting [drop-naturally](#drop-naturally) on the preset.
+
+#### `exp`
+Experience to drop. The amount and whether to add the experience into the players inventory directly.
+
+```yml
+exp:
+  drop-naturally: true
+  amount: 10-100
+```
+
+#### `chance`
+Chance out of 100% that this item gets dropped.
+
+```yml
+chance: 10
+```
+
+[Supports dynamic amount](#dynamic-amount)
+
+#### Example
+
+A whole composed drop could look something like this.
+
+```yml
+drop-item:
+  material: DIAMOND
+  amount: 1-3
+  name: "&3Special diamond"
+  lores:
+    - "&7Mined by §x§2§a§8§8§d§6%player%"
+  drop-naturally: false
+  enchants:
+    - FORTUNE:2
+  flags:
+    - HIDE_ENCHANTS
+  exp:
+    amount: 10-30
+    drop-naturally: true
+  chance: 10
+```
+*drops a very special diamond with a chance of 10%*
