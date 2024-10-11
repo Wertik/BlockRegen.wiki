@@ -26,7 +26,7 @@ When a region has the `all` property set to true, all presets defined in `Blockl
 
 If the `all` property is switched off for a region it regenerates only according to presets it has added.
 
-To add a preset run `/blockregen region add <region> <preset>`.
-To remove it `/blockregen region remove <region> <preset>`.
-To clear all presets `/blockregen region clear <region>`.
+To add a preset run `/blockregen region add <region> <preset>`. \
+To remove it `/blockregen region remove <region> <preset>`. \
+To clear all presets `/blockregen region clear <region>`. \
 To copy presets from region to another `/blockregen region <region-from> <region-to>`.
