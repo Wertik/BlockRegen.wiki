@@ -8,7 +8,7 @@ Note that all manipulation with regions should be done **in-game**. Not through 
 
 Get a wooden axe. Just as you would with WorldEdit, select two positions with right / left click - two opposite corners of the area you would like to set up. You should see a message in chat telling you the exact coordinates. *(requires permission `blockregen.select`)*
 
-Once you have your points selected, run command `/blockregen region set <preset>>`, where instead of `<preset>` you should write the name of the region.
+Once you have your points selected, run command `/blockregen region set <preset>`, where instead of `<preset>` you should write the name of the region.
 
 ## With WorldEdit
 
