@@ -1,7 +1,0 @@
-📖 Read about the concepts of the plugin in [Getting started](https://github.com/Wertik/BlockRegen/wiki/Getting-started).
-
-## 🧭 Sections
-- [Regions](https://github.com/Wertik/BlockRegen/wiki/Regions)
-- [Presets](https://github.com/Wertik/BlockRegen/wiki/Presets)
-- [Settings](https://github.com/Wertik/BlockRegen/wiki/Settings)
-- [Commands](https://github.com/Wertik/BlockRegen/wiki/Commands)
