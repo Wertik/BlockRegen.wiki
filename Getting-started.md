@@ -13,10 +13,12 @@ mine_diamond:
       type: DIAMOND
 ```
 
-More about presets [here](https://github.com/Wertik/BlockRegen/wiki/Presets)!
+These presets can be later assigned to regeneration regions.
+
+More about presets [here](https://github.com/Wertik/BlockRegen/wiki/Presets).
 
 # Regions
 
-A region is an area in which blocks are regenerated according to presets. They are enabled through the `Enable-Regions` section in `Settings.yml`. Otherwise blocks are regenerated in whole worlds according to the `worlds` option.
+A region is an area in which blocks are regenerated according to presets. They are enabled through the `Use-Regions` option in `Settings.yml`. Otherwise blocks are regenerated in whole worlds according to the `Worlds-Enabled` list.
 
 More on how to create and configure regions [here](https://github.com/Wertik/BlockRegen/wiki/Regions).
