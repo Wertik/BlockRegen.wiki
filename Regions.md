@@ -20,7 +20,8 @@ Now that you have created the region, it's time to configure what blocks should 
 
 ## The `all` property
 
-When a region has the `all` property set to true, all presets defined in `Blocklist.yml` work inside it. To switch this mode on and off use the command `/blockregen region all <preset>`.
+When a region has the `all` property set to true, all presets defined in `Blocklist.yml` work inside it. \
+To switch this mode on and off use the command `/blockregen region all <preset>`.
 
 ## Configuring presets
 
