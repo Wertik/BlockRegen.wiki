@@ -309,3 +309,42 @@ drop-item:
   chance: 10
 ```
 *drops a very special diamond with a chance of 10%*
+
+## Examples
+
+Complete configured presets with descriptions.
+
+```yml
+Blocks:
+  diamond:
+    target-material: DIAMOND_ORE  
+    replace-block: STONE:30;COBBLESTONE
+    console-commands:
+      - "give %player% minecraft:stick 1"
+    tool-required: DIAMOND_PICKAXE
+    enchant-required: UNBREAKING;1
+    particles: flame_crown
+    sound: BLOCK_ANVIL_BREAK
+    regen-delay: 10-30
+    drop-naturally: false
+    natural-break: false
+    drop-item:
+      special_diamond:
+        material: DIAMOND
+        amount: 1-3
+        name: "&3Special diamond"
+        lores:
+          - "&7Mined by §x§2§a§8§8§d§6%player%"
+        drop-naturally: false
+        enchants:
+          - FORTUNE:2
+        flags:
+          - HIDE_ENCHANTS
+        exp:
+          amount: 10-30
+          drop-naturally: true
+        chance: 10
+      cobblestone:
+        material: COBBLESTONE
+```
+*when diamond ore is broken - check that the player has the right tool (diamond pickaxe with unbreaking >= 1). replace the block with either stone or cobblestone based on a 30/70 chance. run a give console command. show the flame_crown particles. play anvil break sound. drop a special diamond on a 10% chance and a stone in all cases. regenerate back into diamond ore after 10-30 seconds.*
