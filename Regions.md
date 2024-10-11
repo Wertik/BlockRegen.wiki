@@ -8,11 +8,11 @@ Note that all manipulation with regions should be done **in-game**. Not through 
 
 Get a wooden axe. Just as you would with WorldEdit, select two positions with right / left click - two opposite corners of the area you would like to set up. You should see a message in chat telling you the exact coordinates. *(requires permission `blockregen.select`)*
 
-Once you have your points selected, run command `/blockregen region set <preset>>`, where instead of `<preset>>` you should write the name of the region.
+Once you have your points selected, run command `/blockregen region set <preset>>`, where instead of `<preset>` you should write the name of the region.
 
 ## With WorldEdit
 
-You can use the full selection utilities of WorldEdit (selection with wooden axe; expanding the selection, etc.), after you have a valid selection, run `/blockregen region set <preset>>`. This creates a region from your WorldEdit selection.
+You can use the full selection utilities of WorldEdit (selection with wooden axe; expanding the selection, etc.), after you have a valid selection, run `/blockregen region set <preset>`. This creates a region from your WorldEdit selection.
 
 # Configuring the region
 
@@ -20,7 +20,7 @@ Now that you have created the region, it's time to configure what blocks should 
 
 ## The `all` property
 
-When a region has the `all` property set to true, all presets defined in `Blocklist.yml` work inside it. To switch this mode on and off use the command `/blockregen region all <preset>>`.
+When a region has the `all` property set to true, all presets defined in `Blocklist.yml` work inside it. To switch this mode on and off use the command `/blockregen region all <preset>`.
 
 ## Configuring presets
 
