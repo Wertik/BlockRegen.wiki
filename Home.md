@@ -5,6 +5,7 @@
 ## 🧭 Sections
 - [Regions](https://github.com/Wertik/BlockRegen/wiki/Regions)
 - [Presets](https://github.com/Wertik/BlockRegen/wiki/Presets)
+- [Scenarios](https://github.com/Wertik/BlockRegen/wiki/Scenarios)
 - [Settings](https://github.com/Wertik/BlockRegen/wiki/Settings)
 - [Commands](https://github.com/Wertik/BlockRegen/wiki/Commands)
 - [Permissions](https://github.com/Wertik/BlockRegen/wiki/Permissions)
