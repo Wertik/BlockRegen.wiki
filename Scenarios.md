@@ -28,6 +28,23 @@ Disable-Other-Break: true
 
 This should protect all other blocks except those that are supposed to be broken.
 
+## Dropping items from custom item plugins
+
+Dropping items from custom item plugins that have a drop command.
+
+[MMOItems](https://www.spigotmc.org/resources/mmoitems.39267/) \
+`Blocklist.yml`
+```yml
+Blocks:
+  special_iron:
+    target-material: iron_ore
+    regen-delay: 10
+    replace-block: cobblestone
+    console-commands:
+      - "mmoitems drop CONSUMABLE BURGER %block_world% %block_x% %block_y% %block_z%"
+```
+[More about the command](https://gitlab.com/phoenix-dvpmt/mmoitems/-/wikis/Commands)
+  
 ## Farm with crops
 
 A farm that allows players to break fully grown crops and regenerates into fresh seeds.
