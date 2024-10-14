@@ -3,10 +3,10 @@
 📖 Read about the concepts of the plugin in [Getting started](https://github.com/Wertik/BlockRegen/wiki/Getting-started).
 
 ## 🧭 Sections
-- [Regions](https://github.com/Wertik/BlockRegen/wiki/Regions)
-- [Presets](https://github.com/Wertik/BlockRegen/wiki/Presets)
-- [Scenarios](https://github.com/Wertik/BlockRegen/wiki/Scenarios)
-- [Settings](https://github.com/Wertik/BlockRegen/wiki/Settings)
-- [Commands](https://github.com/Wertik/BlockRegen/wiki/Commands)
-- [Permissions](https://github.com/Wertik/BlockRegen/wiki/Permissions)
-- [Compatibility](https://github.com/Wertik/BlockRegen/wiki/Compatibility-With-Other-Plugins)
+- [Regions](https://github.com/Wertik/BlockRegen/wiki/Regions) - How to create and configure regions
+- [Presets](https://github.com/Wertik/BlockRegen/wiki/Presets) - Different preset options explained
+- [Scenarios](https://github.com/Wertik/BlockRegen/wiki/Scenarios) - Common ways to use the plugin explained
+- [Settings](https://github.com/Wertik/BlockRegen/wiki/Settings) - Information about options in Settings.yml
+- [Commands](https://github.com/Wertik/BlockRegen/wiki/Commands) - Commands explained
+- [Permissions](https://github.com/Wertik/BlockRegen/wiki/Permissions) - Permissions for regions, presets and block
+- [Compatibility](https://github.com/Wertik/BlockRegen/wiki/Compatibility-With-Other-Plugins) - Notes about compatibility with other plugins
