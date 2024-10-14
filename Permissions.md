@@ -2,6 +2,8 @@ There are permissions that limit who can break in which region, what block or a 
 
 By default, players can break anything. Not having the required permission results in an error message being displayed. You can turn this off by deleting the message in `Messages.yml`.
 
+In order to allow or disallow all presets, blocks or regions you can use a wildcard instead of name. That is `blockregen.preset.*`, `blockregen.block.*`, `blockregen.region.*`.
+
 `blockregen.preset.<name>` \
 where `<name>` should be the name of the preset. This permission limits which presets the player can break.
 
