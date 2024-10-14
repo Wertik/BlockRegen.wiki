@@ -7,7 +7,7 @@ _\*_ Permission `blockregen.admin` allows all of the command permissions.
 | /blockregen reload | Reload the plugin. | `blockregen.admin` |
 | /blockregen debug | Receive debug messages in chat. | `blockregen.debug` |
 | /blockregen bypass | Turn on bypass. This allows you to break blocks without regeneration. | `blockregen.bypass` |
-| /blockregen check | After turning this on and clicking a block you will receive the correct name to use in configuration | `blockregen.check` |
+| /blockregen check | After turning this on and clicking a block you will receive the correct name to use in configuration. | `blockregen.check` |
 | /blockregen tools | Receive configuration tools into your inventory | `blockregen.tools` |
 | /blockregen regen (-p <preset>) (-r <region>) (-w <world>) | Regenerate blocks that correspond to supplied flags. | `blockregen.regen` |
 

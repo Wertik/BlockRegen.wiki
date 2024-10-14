@@ -7,3 +7,5 @@
 - [Presets](https://github.com/Wertik/BlockRegen/wiki/Presets)
 - [Settings](https://github.com/Wertik/BlockRegen/wiki/Settings)
 - [Commands](https://github.com/Wertik/BlockRegen/wiki/Commands)
+- [Permissions](https://github.com/Wertik/BlockRegen/wiki/Permissions)
+- [Compatibility](https://github.com/Wertik/BlockRegen/wiki/Compatibility-With-Other-Plugins)
