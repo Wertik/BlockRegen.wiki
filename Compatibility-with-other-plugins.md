@@ -2,6 +2,8 @@ List of plugins currently compatible with BlockRegen or notes about those that a
 
 # MMOItems
 
+[Plugin page](https://www.spigotmc.org/resources/mmoitems.39267/)
+
 Custom MMOItems blocks are supported for block materials. To use them, prefix the custom block id with `mmoitems:`.
 
 ```yml
@@ -9,6 +11,8 @@ target-material: mmoitems:5
 ```
 
 # Oraxen
+
+[Plugin page](https://oraxen.com/)
 
 Custom Oraxen blocks are supported for block materials. To use them, prefix the custom block id with `oraxen:`.
 
@@ -18,8 +22,26 @@ target-material: oraxen:caveblock
 
 # Enchantment plugins
 
-Most enchantment plugins should be compatible with the plugin.
+Most enchantment plugins should be compatible with BlockRegen.
 
 Tested plugins & enchantments:
 - [EcoEnchants](https://www.spigotmc.org/resources/ecoenchants-%E2%AD%95-250-enchantments-%E2%9C%85-create-custom-enchants-%E2%9C%A8-essentials-cmi-support.79573/) AutoSmelt
 - [CrazyEnchantments](https://hangar.papermc.io/CrazyCrew/CrazyEnchantments) AutoSmelt
+
+# VeinMiner
+
+[Plugin page](https://www.spigotmc.org/resources/veinminer.12038/)
+
+Tested, fully compatible.
+
+# CubCustomDrops
+
+[Plugin page](https://www.spigotmc.org/resources/custom-drops-1-13-1-16-easy-to-use-hard-not-to-want.71153/)
+
+Mostly compatible with the exception of cancelling vanilla drops, that feature breaks regeneration altogether. The way to work around this is setting `natural-break: false` in BlockRegen and allowing vanilla drops for the block in CubCustomDrops. This way the vanilla drops don't get dropped, but you still get the custom drops.
+
+# AutoPickup
+
+[Plugin page](https://www.spigotmc.org/resources/autopickup-1-21-support.70157/)
+
+Unfortunately the plugin duplicates drops and there isn't much that could be done from the side of BlockRegen.
