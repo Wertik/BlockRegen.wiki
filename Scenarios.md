@@ -90,7 +90,7 @@ Blocks:
     natural-break: true
 ```
 *don't forget to reload the plugin with the changes you've made!* \
-[Preset options explained](./Presets.md)
+[Preset options explained](./Presets)
 
 This has a few shortcomings compared to how the mines work at Hypixel:
 - Cobblestone doesn't get replaced with stone after a while
