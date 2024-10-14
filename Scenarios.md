@@ -50,7 +50,7 @@ run `/rg flags three -g nonmembers block-break allow`
 > Setting `block-break` to `allow` doesn't only allow players to mine, but also to destoy with TNTs and pistons. Make sure you know what you're doing. \
 > More [here](https://worldguard.enginehub.org/en/latest/regions/flags/#protection-related). \
 > \
-> The ideal solution would be allowing only player breaking the blocks. That was possible using WorldGuardExtraFlags. Unfortunately it doesn't have such a flag anymore due to 1.13 release changes. More about that [here](https://github.com/aromaa/WorldGuardExtraFlags/issues/226).
+> The ideal solution would be allowing only player to break blocks. That was possible using WorldGuardExtraFlags. Unfortunately it doesn't have such a flag anymore due to 1.13 release changes. More about that [here](https://github.com/aromaa/WorldGuardExtraFlags/issues/226).
 
 With breaking allowed in the WorldGuard region, deny breaking other blocks than those configured in BlockRegen. \
 `Settings.yml`
