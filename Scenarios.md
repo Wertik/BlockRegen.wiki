@@ -1,4 +1,4 @@
-This is a page with the most common ways this plugin is used by admins or concepts that could help you achieve your goal. Most of them assume you already have a region created or have a whole world regenerating. Learn how to create a region [here](./Regions.md).
+This is a page with the most common ways this plugin is used by admins or concepts that could help you achieve your goal. Most of them assume you already have a region created or have a whole world regenerating. Learn how to create a region [here](./Regions).
 
 ## Using BlockRegen with WorldGuard
 
@@ -61,7 +61,7 @@ Blocks:
     natural-break: true
 ```
 *don't forget to reload the plugin with the changes you've made!* \
-[Preset options explained](./Presets.md)
+[Preset options explained](./Presets)
 
 ## Mines similar to Hypixel Skyblock
 
