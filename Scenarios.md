@@ -1,4 +1,4 @@
-This is a page with the most common ways this plugin is used by admins or concepts that could help you achieve your goal. Most of them assume you already have a regenerative area set up, either through a region or a whole world. Learn how to do that [here](./Regions.md).
+This is a page with the most common ways this plugin is used by admins or concepts that could help you achieve your goal. Most of them assume you already have a region created or have a whole world regenerating. Learn how to create a region [here](./Regions.md).
 
 ## Using BlockRegen with WorldGuard
 
@@ -60,9 +60,10 @@ Blocks:
     regen-delay: 0
     natural-break: true
 ```
-*don't forget to reload the plugin with the changes you've made!*
+*don't forget to reload the plugin with the changes you've made!* \
+[Preset options explained](./Presets.md)
 
-## Mine similar to Hypixel Skyblock
+## Mines similar to Hypixel Skyblock
 
 Emulate Hypixel Skyblock mines. After mining an ore, replace it with stone and later with cobblestone.
 
@@ -88,12 +89,13 @@ Blocks:
     regen-delay: 10
     natural-break: true
 ```
-*don't forget to reload the plugin with the changes you've made!*
+*don't forget to reload the plugin with the changes you've made!* \
+[Preset options explained](./Presets.md)
 
 This has a few shortcomings compared to how the mines work at Hypixel:
 - Cobblestone doesn't get replaced with stone after a while
   - Will get implemented in near future
 - Places of appearance of ores aren't random
-- T[here](https://worldguard.enginehub.org/en/latest/regions/flags/#protection-related)'s no protection against mining the same spot (on Hypixel it stops dropping items after being mined a certain amount of times in a row)
+- There's no protection against mining the same spot (on Hypixel it stops dropping items after being mined a certain amount of times in a row)
 
 
