@@ -188,6 +188,33 @@ drop-item:
 
 Note that these features are supported within options that have them listed on this page.
 
+### Node data (Block data)
+
+Node data represents extra properties certain blocks can have - crop age, log rotation, etc.. BlockRegen supports only a selection of these.
+
+For use in materials, provide them in square brackets after the material name
+```yml
+regenerate-into: wheat[age=3]
+```
+
+When used in `target-material`, only blocks matching all specified properties will be regenerated.
+
+#### Skull textures
+
+Skull textures are supported through the `skull` node data property. This can contain base64, player UUID, player name or a url (for ex. from https://minecraft-heads.com/custom-headshttps://minecraft-heads.com/custom-heads).
+
+```yml
+regenerate-into: player_head[skull=Wertik1206]
+```
+
+```yml
+regenerate-into: player_head[skull=365fbf1d-fb5b-3275-8d48-1c35666ba4f1]
+```
+
+```yml
+replace-block: player_head[skull=eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2IyOWNmM2JmMmYyNzk1MzM4OGQ5NTYzYmY5ZTgzYmIxYWVkZmM0NzA1ZjNmYTdjNzc0OGYwYTc5NzY2Y2Q5ZSJ9fX0]
+```
+
 ### Dynamic materials
 
 In most cases multiple materials can be provided.
