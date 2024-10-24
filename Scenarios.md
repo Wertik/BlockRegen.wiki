@@ -44,6 +44,19 @@ Blocks:
       - "mmoitems drop CONSUMABLE BURGER %block_world% %block_x% %block_y% %block_z%"
 ```
 [More about the command](https://gitlab.com/phoenix-dvpmt/mmoitems/-/wikis/Commands)
+
+[ItemsAdder](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/) \
+`Blocklist.yml`
+```yml
+Blocks:
+  special_iron:
+    target-material: iron_ore
+    regen-delay: 10
+    replace-block: cobblestone
+    console-commands:
+      - "iadrop myitems:red_block %block_x% %block_y% %block_z% %block_world% 1"
+```
+[More about the command](https://itemsadder.devs.beer/plugin-usage/commands)
   
 ## Farm with crops
 
