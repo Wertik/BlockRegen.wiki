@@ -10,6 +10,8 @@ Custom MMOItems blocks are supported for block materials. To use them, prefix th
 target-material: mmoitems:5
 ```
 
+In order to drop custom items [use the command](https://github.com/Wertik/BlockRegen/wiki/Scenarios#dropping-items-from-custom-item-plugins).
+
 # Oraxen
 
 [Plugin page](https://oraxen.com/)
@@ -19,6 +21,18 @@ Custom Oraxen blocks are supported for block materials. To use them, prefix the 
 ```yml
 target-material: oraxen:caveblock
 ```
+
+# ItemsAdder
+
+[Plugin page](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/)
+
+Custom ItemsAdder blocks are supported for block materials. To use them, prefix the custom block namespaced id with `ia:`.
+
+```yml
+target-material: ia:myitems:red_block
+```
+
+In order to drop custom items [use the command](https://github.com/Wertik/BlockRegen/wiki/Scenarios#dropping-items-from-custom-item-plugins).
 
 # Enchantment plugins
 
