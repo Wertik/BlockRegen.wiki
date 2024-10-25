@@ -75,11 +75,25 @@ Vault money reward the player should be given when breaking the block.
 
 Console commands to be fired when this block is broken.
 
+Allows to specify a chance for each command.
+
+```yml
+console-commands:
+- "50 ; say Hello!"
+```
+
 [Supports placeholders](#placeholders)
 
 ### `player-commands`
 
 Player commands to be fired when this block is broken.
+
+Allows to specify a chance for each command.
+
+```yml
+player-commands:
+- "50 ; me Hello!"
+```
 
 [Supports placeholders](#placeholders)
 
