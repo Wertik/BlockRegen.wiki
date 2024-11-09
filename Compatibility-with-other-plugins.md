@@ -22,6 +22,8 @@ Custom Oraxen blocks are supported for block materials. To use them, prefix the 
 target-material: oraxen:caveblock
 ```
 
+Note: setting `natural-break: false` in BlockRegen will not disable Oraxen drops. Do that through Oraxen configuration.
+
 # ItemsAdder
 
 [Plugin page](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/)
