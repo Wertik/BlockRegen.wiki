@@ -19,6 +19,6 @@ More about presets [here](https://github.com/Wertik/BlockRegen/wiki/Presets).
 
 # Regions
 
-A region is an area in which blocks are regenerated according to presets. They are enabled through the `Use-Regions` option in `Settings.yml`. Otherwise blocks are regenerated in whole worlds according to the `Worlds-Enabled` list.
+A region is an area in which blocks are regenerated according to presets. These regions can be specific selected areas or whole worlds.
 
 More on how to create and configure regions [here](https://github.com/Wertik/BlockRegen/wiki/Regions).
