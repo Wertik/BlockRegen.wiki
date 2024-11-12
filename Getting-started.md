@@ -25,9 +25,9 @@ A region is an area in which blocks are regenerated according to presets. These 
 
 More on how to create and configure regions [here](https://github.com/Wertik/BlockRegen/wiki/Regions).
 
-# Example of configuration
+# Example configuration
 
-Goal: Configure a small region that regenerates diamond ore into gold ore.
+Goal: Configure a region that regenerates diamond ore into gold ore.
 
 **First, create a preset** configuration in `Blocklist.yml`.
 ```yml
@@ -50,4 +50,4 @@ Blocks:
 All newly created regions have the `all` property on. This means all presets are set to regenerate in them. Change this by running `/blockregen region all <name>`. \
 **Assign your presets** with `/blockregen region add <region name> gold` and `/blockregen region add <region name> diamond`.
 
-Diamond and gold ores should now regenerate according to the configuration. More about [presets](./Presets) and [region](./Regions).
+Diamond and gold ores should now regenerate according to the configuration. More about [presets](./Presets) and [regions](./Regions).
