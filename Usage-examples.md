@@ -1,5 +1,33 @@
 This is a page with the most common ways this plugin is used by admins or concepts that could help you achieve your goal. Most of them assume you already have a region created or have a whole world regenerating. Learn how to create a region [here](./Regions).
 
+## Different behaviour per-region with the same block type
+
+Make the same block type behave differently based on the region it's located in. This can be achieved relatively easily using the fact that more presets can target the same block type. We will define two presets with two different names and behaviours, but the same `target-material` property.
+
+```yml
+Blocks:
+  diamond_1:
+    target-material: DIAMOND_ORE
+    regen-delay: 10
+    replace-block: BEDROCK
+    drop-item:
+      type: diamond
+      amount: 1
+      name: "&3Diamond from mine 1"
+  diamond_2:
+    target-material: DIAMOND_ORE
+    regen-delay: 20-30
+    replace-block: cobblestone
+    drop-item:
+      type: diamond
+      amount: 1-3
+      name: "&9Diamond from mine 2"
+```
+*don't forget to reload the plugin with the changes you've made!* \
+[Preset options explained](./Presets)
+
+**Now assign** these presets to two different regions using `/blockregen region add <region name> <preset name>`.
+
 ## Using BlockRegen with WorldGuard
 
 Use WorldGuard protection over a BlockRegen region. First create a BlockRegen region and a WorldGuard region overlapping each other.
