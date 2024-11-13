@@ -5,7 +5,7 @@
 ## 🧭 Sections
 - [Regions](https://github.com/Wertik/BlockRegen/wiki/Regions) - How to create and configure regions
 - [Presets](https://github.com/Wertik/BlockRegen/wiki/Presets) - Different preset options explained
-- [Scenarios](https://github.com/Wertik/BlockRegen/wiki/Scenarios) - Common ways to use the plugin explained
+- [Usage examples](https://github.com/Wertik/BlockRegen/wiki/Usage-examples) - Common ways to use the plugin explained
 - [Settings](https://github.com/Wertik/BlockRegen/wiki/Settings) - Information about options in Settings.yml
 - [Commands](https://github.com/Wertik/BlockRegen/wiki/Commands) - Commands explained
 - [Permissions](https://github.com/Wertik/BlockRegen/wiki/Permissions) - Permissions for regions, presets and block
