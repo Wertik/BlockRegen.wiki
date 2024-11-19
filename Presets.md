@@ -108,7 +108,7 @@ tool-required: DIAMOND_PICKAXE, IRON_PICKAXE
 ```
 *the player would have to have a diamond or an iron pickaxe*
 
-### `enchant-required`
+### `enchants-required`
 
 List of enchantments the tool is required to have in order to be allowed to break the block.
 
@@ -160,6 +160,24 @@ Default: `true`
 When disabled (false), attempts to place block drops directly into the players inventory. If it's full, drops it on the ground as usual.
 
 When enabled, drops the items from the block as normal.
+
+Default: `true`
+
+### `handle-crops`
+
+When a block is broken under a crop, regenerate the crop after the block as well. When a multiblock crop (cactus, sugarcane, bamboo,...) are broken, handle all of the blocks (their drops, regeneration). Setting to false disables these behaviours.
+
+Default: `true`
+
+### `regenerate-whole`
+
+When a multiblock crop is broken (cactus, sugar cane, bamboo,...) regenerate all of its blocks. When set to false, only the base block regenerates if broken.
+
+Default: `false`
+
+### `check-solid-ground`
+
+When a block is broken under any crop, check for solid ground under the crop when regenerating. If the block under the crop is regenerating, wait for it.
 
 Default: `true`
 
