@@ -237,7 +237,7 @@ In order to get the correct node data to use for configuration, use the command 
 
 | key | values | description | version notes |
 | -- | -- | -- | -- |
-| `facing` | `north`, `east`, `south`, `west`, `up`, `down`, `north_east`, `north_west`, `south_east`, `south_west`, `west_north_west`, `north_north_west`, `north_north_east`, `east_north_east`, `east_south_east`, `south_south_east`, `south_south_west`, `west_south_west` | direction for directionable blocks | |
+| `facing` | `NORTH`, `EAST`, `SOUTH`, `WEST`, `UP`, `DOWN`, `NORTH_EAST`, `NORTH_WEST`, `SOUTH_EAST`, `SOUTH_WEST`, `WEST_NORTH_WEST`, `NORTH_NORTH_WEST`, `NORTH_NORTH_EAST`, `EAST_NORTH_EAST`, `EAST_SOUTH_EAST`, `SOUTH_SOUTH_EAST`, `SOUTH_SOUTH_WEST`, `WEST_SOUTH_WEST` | direction for directionable blocks | |
 | `age` | integer <0; max age>, max age depends on the crop | crop age | |
 | `skull` | [explained here](#skull-textures) | skull texture for a player head | |
 | `stairShape` | `STRAIGHT`, `INNER_LEFT`, `INNER_RIGHT`, `OUTER_LEFT`, `OUTER_RIGHT` | stair shape for stairs | `>=1.13` |
