@@ -231,6 +231,27 @@ regenerate-into: wheat[age=3]
 
 When used in `target-material`, only blocks matching all specified properties will be regenerated.
 
+In order to get the correct node data to use for configuration, use the command `/blockregen check`.
+
+#### Available node data properties
+
+| key | values | description | version notes |
+| -- | -- | -- | -- |
+| `facing` | `north`, `east`, `south`, `west`, `up`, `down`, `north_east`, `north_west`, `south_east`, `south_west`, `west_north_west`, `north_north_west`, `north_north_east`, `east_north_east`, `east_south_east`, `south_south_east`, `south_south_west`, `west_south_west` | direction for directionable blocks | |
+| `age` | integer <0; max age>, max age depends on the crop | crop age | |
+| `skull` | [explained here](#skull-textures) | skull texture for a player head | |
+| `stairShape` | `STRAIGHT`, `INNER_LEFT`, `INNER_RIGHT`, `OUTER_LEFT`, `OUTER_RIGHT` | stair shape for stairs | `>=1.13` |
+| `axis` | `X`, `Y`, `Z` | axis for orientable blocks | `>=1.13` |
+| `powered` | `true`, `false` | whether a powerable block is powered | `>=1.13` |
+| `instrument` | `PIANO`, `BASS_DRUM`, `SNARE_DRUM`, `STICKS`, `BASS_GUITAR`, `FLUTE`, `BELL`, `GUITAR`, `CHIME`, `XYLOPHONE`, `IRON_XYLOPHONE`, `COW_BELL`, `DIDGERIDOO`, `BIT`, `BANJO`, `PLING`, `ZOMBIE`, `SKELETON`, `CREEPER`, `DRAGON`, `WITHER_SKELETON`, `PIGLIN`, `CUSTOM_HEAD` | note block instrument | `>=1.13` |
+| `noteId` | byte, 0 - 255 | internal note id of a note block note | `>=1.13` |
+| `octave` | integer, 0 - max init | octave of a note block note | `>=1.13` |
+| `tone` | `C`, `D`, `E`, `F`, `G`, `A`, `B`, `C` | tone of a note block note | `>=1.13` |
+| `sharped` | `true`, `false` | whether a note block note is sharped | `>=1.13` |
+| `rotation` | `north`, `east`, `south`, `west`, `up`, `down`, `north_east`, `north_west`, `south_east`, `south_west`, `west_north_west`, `north_north_west`, `north_north_east`, `east_north_east`, `east_south_east`, `south_south_east`, `south_south_west`, `west_south_west` | blocks that have a rotation | `>=1.13` |
+| `species` | `GENERIC`, `REDWOOD`, `BIRCH`, `JUNGLE`, `ACACIA`, `DARK_OAK` | tree species of wood | `<1.13` |
+| `inverted` | `true`, `false` | whether stairs are inverted or not | `<1.13` |
+
 #### Skull textures
 
 Skull textures are supported through the `skull` node data property. This can contain base64, player UUID, player name or a url (for ex. from https://minecraft-heads.com/custom-headshttps://minecraft-heads.com/custom-heads).
