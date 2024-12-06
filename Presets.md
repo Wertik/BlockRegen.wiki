@@ -296,6 +296,10 @@ Some placeholders are provided be default.
 | Placeholder | Description |
 | -- | -- |
 | %player% | Name of the player. |
+| %block_x% | X coordinate of the broken block. |
+| %block_y% | y coordinate of the broken block. |
+| %block_z% | z coordinate of the broken block. |
+| %block_world% | World name of the broken block. |
 
 PlaceholderAPI placeholders are supported when the plugin is installed.
 
