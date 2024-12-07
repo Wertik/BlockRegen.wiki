@@ -139,6 +139,16 @@ Valid options: `flame_crown`, `witch_spell`, `fireworks`
 particles: flame_crown
 ```
 
+### `regeneration-particles`
+
+Particle to display when the block is regenerated.
+
+Valid options: `flame_crown`, `witch_spell`, `fireworks`
+
+```yml
+regeneration-particles: flame_crown
+```
+
 ### `sound`
 
 Sound to play when the block is broken.
