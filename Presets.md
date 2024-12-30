@@ -191,6 +191,12 @@ When a block is broken under any crop, check for solid ground under the crop whe
 
 Default: `true`
 
+### `disable-physics`
+
+Disable physics of blocks around this block. Useful for placing blocks above or on these blocks and making sure they stay after regeneration / replacement.
+
+Default: `false`
+
 ### `drop-item`
 
 Items that should drop from the block whene it's broken.
@@ -333,6 +339,16 @@ Custom name, [supports placeholders](#placeholders), colors and hex (through the
 
 ```yml
 name: "§x§d§6§6§e§0§1Sand"
+```
+
+#### `item-model`
+
+The path to a custom model in the loaded resource pack. Available on 1.21.2+.
+
+More [here](https://minecraft.wiki/w/Data_component_format#item_model).
+
+```yml
+item-model: "/assets/minecraft/items/iron_ingot"
 ```
 
 #### `lores`
