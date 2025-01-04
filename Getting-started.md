@@ -1,5 +1,7 @@
 # Basic concepts
 
+This plugin is intended to regenerate single blocks that represent ore nodes. After being mined, they get replaced with an unminable block. After the regeneration time has passed, they get regenerated and can be mined again.
+
 ## Presets
 
 A "preset" is a section in `Blocklist.yml` describing how a block should be treated when broken - its drops, what it gets replaced with, what it regenerates into, etc.

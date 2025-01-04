@@ -10,6 +10,7 @@ _\*_ Permission `blockregen.admin` allows all of the command permissions.
 | /blockregen check | After turning this on and clicking a block you will receive the correct name to use in configuration. | `blockregen.check` |
 | /blockregen tools | Receive configuration tools into your inventory | `blockregen.tools` |
 | /blockregen regen (-p <preset>) (-r <region>) (-w <world>) | Regenerate blocks that correspond to supplied flags. | `blockregen.regen` |
+| /blockregen stats | Shows currently regenerating blocks. | `blockregen.admin` |
 
 # Regions
 
