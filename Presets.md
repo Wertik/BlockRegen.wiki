@@ -146,13 +146,17 @@ sound: AMBIENT_UNDERWATER_ENTER
 
 Default: `true`
 
-`drop-naturally` When disabled (false), attempts to place block drops directly into the players inventory. If it's full, drops it on the ground as usual.
+`drop-naturally` When disabled (`false`), attempts to place block drops directly into the players inventory. If it's full, drops it on the ground as usual.
 
 When enabled, drops the items from the block as normal.
 
 Default: `true`
 
-`handle-crops` When a block is broken under a crop, regenerate the crop after the block as well. When a multiblock crop (cactus, sugarcane, bamboo,...) are broken, handle all of the blocks (their drops, regeneration). Setting to false disables these behaviours.
+`apply-fortune` When disabled (`false`), doesn't apply fortune to custom drops.
+
+Default: `true`
+
+`handle-crops` When a block is broken under a crop, regenerate the crop after the block as well. When a multiblock crop (cactus, sugarcane, bamboo,...) are broken, handle all of the blocks (their drops, regeneration). Setting it to `false` disables these behaviours.
 
 Default: `true`
 
