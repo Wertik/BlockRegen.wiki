@@ -16,7 +16,7 @@ Blocks:
 
 All options are optional, if not provided their default values are used. At least one option has to be specified due to the nature of the YAML parser.
 
-`target-material` The material of the block to regenerate, multiple presets can target the same material. That allows us to define different presets in more regions for the same block.
+<a id="target-material" name="target-material" href="#target-material">`target-material`</a> The material of the block to regenerate, multiple presets can target the same material. That allows us to define different presets in more regions for the same block.
 
 The value has to be a valid block material.
 
@@ -49,7 +49,7 @@ Default: `AIR`
 
 [Supports dynamic materials](#dynamic-materials)
 
-`regen-delay` The time in seconds after which the block should be regenerated into the `regenerate-into` material specified.
+<a id="regen-delay" name="regen-delay" href="#regen-delay">`regen-delay`</a> The time in seconds after which the block should be regenerated into the `regenerate-into` material specified.
 ```yml
 regen-delay: 10
 ```
@@ -62,15 +62,15 @@ Default: `3`
 
 [Supports dynamic amount](#dynamic-amount)
 
-`regenerate-into` Block material to regenerate the block into after the regeneration period specified by `regen-delay` has ended.
+<a id="regenerate-into" name="regenerate-into" href="#regenerate-into">`regenerate-into`</a> Block material to regenerate the block into after the regeneration period specified by `regen-delay` has ended.
 
 Default: the original type of the block
 
 [Supports dynamic materials](#dynamic-materials)
 
-`money` Vault money reward the player should be given when breaking the block.
+<a id="money" name="money" href="#money">`money`</a> Vault money reward the player should be given when breaking the block.
 
-`console-commands` Console commands to be fired when this block is broken.
+<a id="console-commands" name="console-commands" href="#console-commands">`console-commands`</a> Console commands to be fired when this block is broken.
 
 Allows to specify a chance for each command.
 
@@ -81,7 +81,7 @@ console-commands:
 
 [Supports placeholders](#placeholders)
 
-`player-commands` Player commands to be fired when this block is broken.
+<a id="player-commands" name="player-commands" href="#player-commands">`player-commands`</a> Player commands to be fired when this block is broken.
 
 Allows to specify a chance for each command.
 
@@ -92,7 +92,7 @@ player-commands:
 
 [Supports placeholders](#placeholders)
 
-`tool-required` A list of tool materials this block can be broken with.
+<a id="tool-required" name="tool-required" href="#tool-required">`tool-required`</a> A list of tool materials this block can be broken with.
 
 You can supply multiple different materials seperated by a comma.
 
@@ -101,7 +101,7 @@ tool-required: DIAMOND_PICKAXE, IRON_PICKAXE
 ```
 *the player would have to have a diamond or an iron pickaxe*
 
-`enchants-required` List of enchantments the tool is required to have in order to be allowed to break the block.
+<a id="enchants-required" name="enchants-required" href="#enchants-required">`enchants-required`</a> List of enchantments the tool is required to have in order to be allowed to break the block.
 
 Multiple enchants with levels separated by a comma.
 
@@ -110,7 +110,7 @@ enchants-required: FORTUNE;2, MENDING
 ```
 *a player would have to have a tool with fortune 2 and mending*
 
-`jobs-check` A list of job levels required in order to break this block.
+<a id="jobs-check" name="jobs-check" href="#jobs-check">`jobs-check`</a> A list of job levels required in order to break this block.
 
 Requires Jobs Reborn installed.
 
@@ -118,7 +118,7 @@ Requires Jobs Reborn installed.
 jobs-check: Farmer;2
 ```
 
-`particles` Particle to display when the block is broken.
+<a id="particles" name="particles" href="#particles">`particles`</a> Particle to display when the block is broken.
 
 Valid options: `flame_crown`, `witch_spell`, `fireworks`
 
@@ -126,7 +126,7 @@ Valid options: `flame_crown`, `witch_spell`, `fireworks`
 particles: flame_crown
 ```
 
-`regeneration-particles` Particle to display when the block is regenerated.
+<a id="regeneration-particles" name="regeneration-particles" href="#regeneration-particles">`regeneration-particles`</a> Particle to display when the block is regenerated.
 
 Valid options: `flame_crown`, `witch_spell`, `fireworks`
 
@@ -134,7 +134,7 @@ Valid options: `flame_crown`, `witch_spell`, `fireworks`
 regeneration-particles: flame_crown
 ```
 
-`sound` Sound to play when the block is broken.
+<a id="sound" name="sound" href="#sound">`sound`</a> Sound to play when the block is broken.
 
 Valid options [here](https://github.com/CryptoMorin/XSeries/blob/master/src/main/java/com/cryptomorin/xseries/XSound.java#L63).
 
@@ -142,37 +142,37 @@ Valid options [here](https://github.com/CryptoMorin/XSeries/blob/master/src/main
 sound: AMBIENT_UNDERWATER_ENTER
 ```
 
-`natural-break` When enabled, the usual drops and experience are dropped when the block is broken.
+<a id="natural-break" name="natural-break" href="#natural-break">`natural-break`</a> When enabled, the usual drops and experience are dropped when the block is broken.
 
 Default: `true`
 
-`drop-naturally` When disabled (`false`), attempts to place block drops directly into the players inventory. If it's full, drops it on the ground as usual.
+<a id="drop-naturally" name="drop-naturally" href="#drop-naturally">`drop-naturally`</a> When disabled (`false`), attempts to place block drops directly into the players inventory. If it's full, drops it on the ground as usual.
 
 When enabled, drops the items from the block as normal.
 
 Default: `true`
 
-`apply-fortune` When disabled (`false`), doesn't apply fortune to custom drops.
+<a id="apply-fortune" name="apply-fortune" href="#apply-fortune">`apply-fortune`</a> When disabled (`false`), doesn't apply fortune to custom drops.
 
 Default: `true`
 
-`handle-crops` When a block is broken under a crop, regenerate the crop after the block as well. When a multiblock crop (cactus, sugarcane, bamboo,...) are broken, handle all of the blocks (their drops, regeneration). Setting it to `false` disables these behaviours.
+<a id="handle-crops" name="handle-crops" href="#handle-crops">`handle-crops`</a> When a block is broken under a crop, regenerate the crop after the block as well. When a multiblock crop (cactus, sugarcane, bamboo,...) are broken, handle all of the blocks (their drops, regeneration). Setting it to `false` disables these behaviours.
 
 Default: `true`
 
-`regenerate-whole` When a multiblock crop is broken (cactus, sugar cane, bamboo,...) regenerate all of its blocks. When set to false, only the base block regenerates if broken.
+<a id="regenerate-whole" name="regenerate-whole" href="#regenerate-whole">`regenerate-whole`</a> When a multiblock crop is broken (cactus, sugar cane, bamboo,...) regenerate all of its blocks. When set to `false`, only the base block regenerates if broken.
 
 Default: `false`
 
-`check-solid-ground` When a block is broken under any crop, check for solid ground under the crop when regenerating. If the block under the crop is regenerating, wait for it.
+<a id="check-solid-ground" name="check-solid-ground" href="#check-solid-ground">`check-solid-ground`</a> When a block is broken under any crop, check for solid ground under the crop when regenerating. If the block under the crop is regenerating, wait for it.
 
 Default: `true`
 
-`disable-physics` Disable physics of blocks around this block. Useful for placing blocks above or on these blocks and making sure they stay after regeneration / replacement.
+<a id="disable-physics" name="disable-physics" href="#disable-physics">`disable-physics`</a> Disable physics of blocks around this block. Useful for placing blocks above or on these blocks and making sure they stay after regeneration / replacement.
 
 Default: `false`
 
-`drop-item` Items that should drop from the block whene it's broken.
+<a id="drop-item" name="drop-item" href="#drop-item">`drop-item`</a> Items that should drop from the block whene it's broken.
 
 ```yml
 drop-item:
@@ -296,14 +296,14 @@ PlaceholderAPI placeholders are supported when the plugin is installed.
 
 There are two types of drops: vanilla and externally provided drops from other plugins. Options below are applicable to both.
 
-`amount`
+<a id="amount" name="amount" href="#amount">`amount`</a>
 Amount of the item to drop.
 
 [Supports dynamic amount](#dynamic-amount)
 
-`drop-naturally` Whether to add the item into the players inventory directly. This option overrides setting [drop-naturally](#drop-naturally) on the preset.
+<a id="drop-naturally" name="drop-naturally" href="#drop-naturally">`drop-naturally`</a> Whether to add the item into the players inventory directly. This option overrides setting [drop-naturally](#drop-naturally) on the preset.
 
-`exp` Experience to drop. The amount and whether to add the experience into the players inventory directly.
+<a id="exp" name="exp" href="#exp">`exp`</a> Experience to drop. The amount and whether to add the experience into the players inventory directly.
 
 ```yml
 exp:
@@ -311,7 +311,7 @@ exp:
   amount: 10-100
 ```
 
-`chance` Chance out of 100% that this item gets dropped.
+<a id="chance" name="chance" href="#chance">`chance`</a> Chance out of 100% that this item gets dropped.
 
 ```yml
 chance: 10.2
@@ -323,17 +323,17 @@ chance: 10.2
 
 Options for vanilla minecraft drops.
 
-`material` The material of the dropped item.
+<a id="material" name="material" href="#material">`material`</a> The material of the dropped item.
 
-`custom-model-data` Custom model data, works on versions above 1.14.
+<a id="custom-model-data" name="custom-model-data" href="#custom-model-data">`custom-model-data`</a> Custom model data, works on versions above 1.14.
 
-`name` Custom name, [supports placeholders](#placeholders), colors and hex (through the [console format](https://alonsoaliaga.github.io/generator/)).
+<a id="name" name="name" href="#name">`name`</a> Custom name, [supports placeholders](#placeholders), colors and hex (through the [console format](https://alonsoaliaga.github.io/generator/)).
 
 ```yml
 name: "§x§d§6§6§e§0§1Sand"
 ```
 
-`item-model` The path to a custom model in the loaded resource pack. Available on 1.21.2+.
+<a id="item-model" name="item-model" href="#item-model">`item-model`</a> The path to a custom model in the loaded resource pack. Available on 1.21.2+.
 
 More [here](https://minecraft.wiki/w/Data_component_format#item_model).
 
@@ -341,14 +341,14 @@ More [here](https://minecraft.wiki/w/Data_component_format#item_model).
 item-model: "/assets/minecraft/items/iron_ingot"
 ```
 
-`lores` Custom lore, a list of lines, [supports placeholders](#placeholders), colors and hex (through the [console format](https://alonsoaliaga.github.io/generator/)).
+<a id="lores" name="lores" href="#lores">`lores`</a> Custom lore, a list of lines, [supports placeholders](#placeholders), colors and hex (through the [console format](https://alonsoaliaga.github.io/generator/)).
 
 ```yml
 lores:
   - "§x§d§6§6§e§0§1Sand"
 ```
 
-`enchants` Enchantments to apply to the item. A list of enchants with their levels seperated by a colon.
+<a id="enchants" name="enchants" href="#enchants">`enchants`</a> Enchantments to apply to the item. A list of enchants with their levels seperated by a colon.
 
 ```yml
 enchants:
@@ -356,7 +356,7 @@ enchants:
   - UNBREAKING:2
 ```
 
-`flags` Item flags to apply to the item. Find options [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
+<a id="flags" name="flags" href="#flags">`flags`</a> Item flags to apply to the item. Find options [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
 
 ```yml
 flags:
@@ -387,7 +387,7 @@ chance: 10
 
 Drops from other plugins.
 
-`item` identification of the item with the plugin. Has to contain a [plugin prefix](#plugin-prefix).
+<a id="item" name="item" href="#item">`item`</a> identification of the item with the plugin. Has to contain a [plugin prefix](#plugin-prefix).
 
 **Example**
 
