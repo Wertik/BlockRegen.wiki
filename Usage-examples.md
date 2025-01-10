@@ -130,8 +130,8 @@ Emulate Hypixel Skyblock mines. After mining an ore, replace it with stone and l
 `Blocklist.yml`
 ```yml
 Blocks:
-  iron:
-    target-material: iron_ore
+  coal:
+    target-material: coal_ore
     regenerate-into: stone
     regen-delay: 0
     natural-break: true
@@ -142,8 +142,9 @@ Blocks:
     natural-break: true
   cobblestone:
     target-material: cobblestone
-    # Set a low chance of iron respawning to prevent players abusing the same location.
-    regenerate-into: iron_ore:5;stone
+    replace-block: bedrock
+    # Set a low chance of coal respawning to prevent players abusing the same location.
+    regenerate-into: coal_ore:5;stone
     regen-delay: 10
     natural-break: true
 ```
