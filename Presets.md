@@ -1,4 +1,4 @@
-Presets are sections of the `Blocklist.yml` file describing how certain blocks should be regenerated, what they should drop and many more options.
+Presets are sections of the `Blocklist.yml` file describing how certain blocks should be regenerated, what they should drop and more.
 
 You can name the preset anything you want for you to easily identify it.
 
@@ -205,6 +205,20 @@ drop-item:
 
 [More about drops](#drops)
 
+<a id="conditions" name="conditions" href="#conditions">`conditions`</a> Conditions to allow breaking this block.
+
+```yml
+mine_diamond:
+  target-material: diamond_ore
+  regen-delay: 3
+  conditions:
+    tool:
+      material: diamond_pickaxe
+    placeholder: "%player_y% < 100"
+```
+
+[More about conditions](#conditions)
+
 ## General features
 
 Note that these features are supported within options that have them listed on this page.
@@ -292,6 +306,68 @@ Some placeholders are provided be default.
 
 PlaceholderAPI placeholders are supported when the plugin is installed.
 
+### Conditions
+
+Properties in a section can either be in conjuctive form (all of them have to be true) or disjunctive (at least one has to be true). The base section and any other are always in a conjuctive form.
+
+```yml
+conditions:
+  tool:
+    material: DIAMOND_PICKAXE
+  placeholder: "%player_y% < 100"
+```
+*the tool has to be of the material diamond pickaxe AND the value of %player_y% placeholder has to be below 100*
+
+When listed (a line starts with `-`), conditions are in disjunctive form.
+
+```yml
+conditions:
+  tool:
+    material:
+      - DIAMOND_PICKAXE
+      - GOLDEN_PICKAXE
+```
+*the tool has to be either a diamond pickaxe or a golden one*
+
+The relation between conditions can be changed with `any` and `all` sections.
+
+```yml
+conditions:
+  any:
+    - tool:
+        material: DIAMOND_PICKAXE
+    - placeholder: "%player_y% < 100"
+```
+*the tool is diamond pickaxe OR the player's y is below 100*
+
+Conditions can be negated by prepending `^` to the name of the section.
+
+```yml
+conditions:
+  ^tool:
+    material: DIAMOND_PICKAXE
+```
+*the tool can be anything but a diamond pickaxe*
+
+Available default conditions: `placeholder`, `tool` (`material`, `enchants`), `chance`.
+
+`placeholder` Allows a comparative math expression with placeholders. ex.: `%player_y% > 10`, `%player_y% <= %player_x%`. Available operators: `<`, `>`, `<=`, `>=`, `==`, `!=`.
+
+`tool` Compares against the player's tool. Available options: `material`, `enchants`.
+
+`tool.material` Compares against the tool material.
+
+`tool.enchants` Allows for comparative expressions with levels of the enchantments.
+```yml
+tool:
+  material: DIAMOND_PICKAXE
+  enchants:
+    - FORTUNE > 2
+    - EFFICIENCY > 2
+```
+
+`chance` Chance out of 100% that this condition matches. ex.: `chance: 40`.
+
 ### Drops
 
 There are two types of drops: vanilla and externally provided drops from other plugins. Options below are applicable to both.
@@ -311,6 +387,8 @@ exp:
   amount: 10-100
 ```
 
+[Supports dynamic amount](#dynamic-amount)
+
 <a id="chance" name="chance" href="#chance">`chance`</a> Chance out of 100% that this item gets dropped.
 
 ```yml
@@ -318,6 +396,19 @@ chance: 10.2
 ```
 
 [Supports dynamic amount](#dynamic-amount)
+
+Conditions can be applied to drops.
+
+```yml
+diamond:
+  material: diamond
+  amount: 1-3
+  conditions:
+    tool:
+      material: diamond_pickaxe
+```
+
+[More about condititons](#conditions)
 
 #### Vanilla drops
 
@@ -425,6 +516,7 @@ drop-item:
 
 Complete configured presets with descriptions.
 
+`Blocklist.yml`
 ```yml
 Blocks:
   diamond:
