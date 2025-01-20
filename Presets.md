@@ -205,7 +205,7 @@ drop-item:
 
 [More about drops](#drops)
 
-<a id="conditions" name="conditions" href="#conditions">`conditions`</a> Conditions to allow breaking this block.
+<a id="preset.conditions" name="preset.conditions" href="#preset.conditions">`conditions`</a> Conditions to allow breaking this block.
 
 ```yml
 mine_diamond:
