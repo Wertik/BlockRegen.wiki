@@ -368,6 +368,13 @@ tool:
 
 `chance` Chance out of 100% that this condition matches. ex.: `chance: 40`.
 
+Conditions from other plugins are supported, check out the [compatibility page](./Compatibility-with-other-plugins.md).
+
+```yml
+conditions:
+  ia/tool: myitems:cool_pickaxe
+```
+
 ### Drops
 
 There are two types of drops: vanilla and externally provided drops from other plugins. Options below are applicable to both.
@@ -492,14 +499,15 @@ drop-naturally: true
 
 ### Plugin prefix
 
-Materials and drop items provided by other plugins have to contain a prefix that notifies BlockRegen which plugin provides it. Each supported plugin has an assigned prefix according to the table below.
+Materials, drop items and conditions provided by other plugins have to contain a prefix that tells BlockRegen which plugin provides it. Each supported plugin has an assigned prefix according to the table below.
 
 | Plugin | Prefix | Provided features |
 | -- | -- | -- |
-| ItemsAdder | `ia` | materials, items |
-| MMOItems | `mmoitems` | materials |
-| Oraxen | `oraxen` | materials, items |
-| Nexo | `nexo` | materials |
+| ItemsAdder | `ia` | materials, items, conditions |
+| MMOItems | `mmoitems` | materials, conditions |
+| Oraxen | `oraxen` | materials, items, conditions |
+| Nexo | `nexo` | materials, conditions |
+| Jobs | `jobs` | condititons |
 
 **Examples**
 

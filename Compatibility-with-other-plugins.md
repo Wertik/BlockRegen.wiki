@@ -12,6 +12,8 @@ target-material: mmoitems:5
 
 In order to drop custom items [use the command](https://github.com/Wertik/BlockRegen/wiki/Scenarios#dropping-items-from-custom-item-plugins).
 
+MMOItems items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `mmoitems/tool`.
+
 # Oraxen
 
 [Plugin page](https://oraxen.com/)
@@ -19,6 +21,8 @@ In order to drop custom items [use the command](https://github.com/Wertik/BlockR
 Custom Oraxen blocks are supported for block materials. To use them, prefix the custom block id with `oraxen:`.
 
 Oraxen items are also supported for drop items. More [here](./Presets.md#external-drops)
+
+Oraxen items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `oraxen/tool`.
 
 # Nexo
 
@@ -32,6 +36,8 @@ target-material: nexo:caveblock
 
 Note: setting `natural-break: false` in BlockRegen will not disable Oraxen drops. Do that through Oraxen configuration.
 
+Nexo items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `nexo/tool`.
+
 # ItemsAdder
 
 [Plugin page](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/)
@@ -43,6 +49,8 @@ target-material: ia:myitems:red_block
 ```
 
 ItemsAdder items are also supported for drop items. More [here](./Presets.md#external-drops)
+
+ItemsAdder items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `ia/tool`.
 
 # Enchantment plugins
 
