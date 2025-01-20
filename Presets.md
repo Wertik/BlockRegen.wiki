@@ -299,6 +299,10 @@ Some placeholders are provided be default.
 | Placeholder | Description |
 | -- | -- |
 | `%player%` | Name of the player. |
+| `%player_x%` | X coordinate of the player. |
+| `%player_y%` | y coordinate of the player. |
+| `%player_z%` | z coordinate of the player. |
+| `%player_world%` | World name of the player. |
 | `%block_x%` | X coordinate of the broken block. |
 | `%block_y%` | y coordinate of the broken block. |
 | `%block_z%` | z coordinate of the broken block. |
@@ -339,6 +343,15 @@ conditions:
     - placeholder: "%player_y% < 100"
 ```
 *the tool is diamond pickaxe OR the player's y is below 100*
+
+```yml
+conditions:
+  placeholder:
+    all:
+      - "%player_y% > 100"
+      - "%block_y% < 100"
+```
+*the player has to be above y 100 and the block below y 100*
 
 Conditions can be negated by prepending `^` to the name of the section.
 
