@@ -156,7 +156,7 @@ Default: `true`
 
 Default: `true`
 
-<a id="handle-crops" name="handle-crops" href="#handle-crops">`handle-crops`</a> When a block is broken under a crop, regenerate the crop after the block as well. When a multiblock crop (cactus, sugarcane, bamboo,...) are broken, handle all of the blocks (their drops, regeneration). Setting it to `false` disables these behaviours.
+<a id="handle-crops" name="handle-crops" href="#handle-crops">`handle-crops`</a> When a block is broken under a crop, regenerate it as well. If a multiblock crop (cactus, sugarcane, bamboo,...) is broken, the plugin handles all of their blocks and regenerates them (according to the [`regenerate-whole`](#regenerate-whole) setting). Setting it to `false` disables these behaviours.
 
 Default: `true`
 
