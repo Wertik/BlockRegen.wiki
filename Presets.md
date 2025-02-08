@@ -170,7 +170,8 @@ Default: `true`
 
 <a id="disable-physics" name="disable-physics" href="#disable-physics">`disable-physics`</a> Disable physics of blocks around this block. Useful for placing blocks above or on these blocks and making sure they stay after regeneration / replacement.
 
-Default: `false`
+Default: `false` \
+Only available on versions `>=1.13.2`
 
 <a id="drop-item" name="drop-item" href="#drop-item">`drop-item`</a> Items that should drop from the block whene it's broken.
 
