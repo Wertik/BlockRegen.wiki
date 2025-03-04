@@ -10,7 +10,7 @@ Custom MMOItems blocks are supported for block materials. To use them, prefix th
 target-material: mmoitems:5
 ```
 
-In order to drop custom items [use the command](https://github.com/Wertik/BlockRegen/wiki/Scenarios#dropping-items-from-custom-item-plugins).
+In order to drop custom items [use the command](./Usage-examples#dropping-items-from-custom-item-plugins).
 
 MMOItems items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `mmoitems/tool`.
 
