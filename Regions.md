@@ -35,7 +35,7 @@ To set priority `/blockregen region priority <name> <priority>`
 ## The `all` property
 
 When a region has the `all` property set to true, all presets defined in `Blocklist.yml` work inside it. \
-To switch this mode on and off use the command `/blockregen region all <preset>`.
+To switch this mode on and off use the command `/blockregen region all <region>`.
 
 ## Configuring presets
 
