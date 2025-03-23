@@ -20,7 +20,7 @@ MMOItems items can be used in [tool conditions](https://github.com/Wertik/BlockR
 
 Custom Oraxen blocks are supported for block materials. To use them, prefix the custom block id with `oraxen:`.
 
-Oraxen items are also supported for drop items. More [here](./Presets.md#external-drops)
+Oraxen items are also supported for drop items. More [here](./Presets#external-drops)
 
 Oraxen items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `oraxen/tool`.
 
@@ -48,7 +48,7 @@ Custom ItemsAdder blocks are supported for block materials. To use them, prefix 
 target-material: ia:myitems:red_block
 ```
 
-ItemsAdder items are also supported for drop items. More [here](./Presets.md#external-drops)
+ItemsAdder items are also supported for drop items. More [here](./Presets#external-drops)
 
 ItemsAdder items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `ia/tool`.
 
