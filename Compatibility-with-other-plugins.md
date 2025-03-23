@@ -1,5 +1,17 @@
 List of plugins currently compatible with BlockRegen or notes about those that are not. If you find any incompatible plugins that would make sense to be added, reach out on discord.
 
+# Plugin prefixes
+
+Materials, drop items and conditions provided by other plugins have to contain a prefix that tells BlockRegen which plugin provides it. Each supported plugin has an assigned prefix according to the table below.
+
+| Plugin | Prefix | Provided features |
+| -- | -- | -- |
+| MMOItems | `mmoitems` | materials, conditions |
+| Oraxen | `oraxen` | materials, items, conditions |
+| Nexo | `nexo` | materials, conditions |
+| ItemsAdder | `ia` | materials, items, conditions |
+| Jobs | `jobs` | condititons |
+
 # MMOItems
 
 [Plugin page](https://www.spigotmc.org/resources/mmoitems.39267/)
@@ -12,7 +24,11 @@ target-material: mmoitems:5
 
 In order to drop custom items [use the command](./Usage-examples#dropping-items-from-custom-item-plugins).
 
-MMOItems items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `mmoitems/tool`.
+MMOItems items can be used in [tool conditions](./Presets#conditions) with the key `mmoitems/tool` and the item's id.
+
+```yml
+mmoitems/tool: 5
+```
 
 # Oraxen
 
@@ -20,9 +36,17 @@ MMOItems items can be used in [tool conditions](https://github.com/Wertik/BlockR
 
 Custom Oraxen blocks are supported for block materials. To use them, prefix the custom block id with `oraxen:`.
 
+```yml
+target-material: oraxen:caveblock
+```
+
 Oraxen items are also supported for drop items. More [here](./Presets#external-drops)
 
-Oraxen items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `oraxen/tool`.
+Oraxen items can be used in [tool conditions](./Presets#conditions) with the key `oraxen/tool` and the item's id.
+
+```yml
+oraxen/tool: cool_pickaxe
+```
 
 # Nexo
 
@@ -34,9 +58,15 @@ Custom Nexo blocks are supported for block materials. To use them, prefix the cu
 target-material: nexo:caveblock
 ```
 
-Note: setting `natural-break: false` in BlockRegen will not disable Oraxen drops. Do that through Oraxen configuration.
+Nexo items are not supported for drop items. Try using a command from nexo to drop them instead.
 
-Nexo items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `nexo/tool`.
+Note: setting `natural-break: false` in BlockRegen will not disable Nexo drops. Do that through the Nexo configuration.
+
+Nexo items can be used in [tool conditions](./Presets#conditions) with the key `nexo/tool` and the item's id.
+
+```yml
+nexo/tool: cool_pickaxe
+```
 
 # ItemsAdder
 
@@ -50,7 +80,11 @@ target-material: ia:myitems:red_block
 
 ItemsAdder items are also supported for drop items. More [here](./Presets#external-drops)
 
-ItemsAdder items can be used in [tool conditions](https://github.com/Wertik/BlockRegen/wiki/Presets#conditions) with the key `ia/tool`.
+ItemsAdder items can be used in [tool conditions](./Presets#conditions) with the key `ia/tool` and the item's id.
+
+```yml
+ia/tool: myitems:cool_pickaxe
+```
 
 # Enchantment plugins
 

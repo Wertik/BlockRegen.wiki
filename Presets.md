@@ -383,7 +383,7 @@ tool:
 
 `chance` Chance out of 100% that this condition matches. ex.: `chance: 40`.
 
-Conditions from other plugins are supported, check out the [compatibility page](./Compatibility-with-other-plugins.md).
+Conditions from other plugins are supported, check out the [compatibility page](./Compatibility-with-other-plugins) for available plugin integrations.
 
 ```yml
 conditions:
@@ -500,7 +500,7 @@ chance: 10
 
 Drops from other plugins.
 
-<a id="item" name="item" href="#item">`item`</a> identification of the item with the plugin. Has to contain a [plugin prefix](#plugin-prefix).
+<a id="item" name="item" href="#item">`item`</a> identification of the item with the plugin. Has to start with a [plugin prefix](./Compatibility-with-other-plugins#plugin-prefix).
 
 **Example**
 
@@ -511,18 +511,6 @@ chance: 25
 drop-naturally: true
 ```
 *puts 2 ItemsAdder items `myitems:red_block` with a chance of 25% into the player's inventory*
-
-### Plugin prefix
-
-Materials, drop items and conditions provided by other plugins have to contain a prefix that tells BlockRegen which plugin provides it. Each supported plugin has an assigned prefix according to the table below.
-
-| Plugin | Prefix | Provided features |
-| -- | -- | -- |
-| ItemsAdder | `ia` | materials, items, conditions |
-| MMOItems | `mmoitems` | materials, conditions |
-| Oraxen | `oraxen` | materials, items, conditions |
-| Nexo | `nexo` | materials, conditions |
-| Jobs | `jobs` | condititons |
 
 **Examples**
 
