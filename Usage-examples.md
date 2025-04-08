@@ -39,7 +39,7 @@ run `/blockregen region set <name>` to create a BlockRegen region named `<name>`
 
 With the regions created, configure the WorldGuard region to allow `block-break` to non-members. This allows all players to mine in this region.
 
-run `/rg flags three -g nonmembers block-break allow`
+run `/rg flag three -g nonmembers block-break allow`
 
 > [!WARNING]  
 > Setting `block-break` to `allow` doesn't only allow players to mine, but also to destoy with TNTs and pistons. Make sure you know what you're doing. \
