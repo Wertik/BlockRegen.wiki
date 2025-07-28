@@ -253,6 +253,7 @@ In order to get the correct node data to use for configuration, use the command 
 | `tone` | `C`, `D`, `E`, `F`, `G`, `A`, `B`, `C` | tone of a note block note | `>=1.13` |
 | `sharped` | `true`, `false` | whether a note block note is sharped | `>=1.13` |
 | `rotation` | `NORTH`, `EAST`, `SOUTH`, `WEST`, `UP`, `DOWN`, `NORTH_EAST`, `NORTH_WEST`, `SOUTH_EAST`, `SOUTH_WEST`, `WEST_NORTH_WEST`, `NORTH_NORTH_WEST`, `NORTH_NORTH_EAST`, `EAST_NORTH_EAST`, `EAST_SOUTH_EAST`, `SOUTH_SOUTH_EAST`, `SOUTH_SOUTH_WEST`, `WEST_SOUTH_WEST` | blocks that have a rotation | `>=1.13` |
+| `waterlogged` | `true`, `false` | waterlogged state | `>=1.13` |
 | `species` | `GENERIC`, `REDWOOD`, `BIRCH`, `JUNGLE`, `ACACIA`, `DARK_OAK` | tree species of wood | `<1.13` |
 | `inverted` | `true`, `false` | whether stairs are inverted or not | `<1.13` |
 | `flowerAmount` | integer `<0; max amount>`, max amount is 4 by default | `>=1.20` | 

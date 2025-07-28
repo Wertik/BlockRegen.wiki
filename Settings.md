@@ -4,6 +4,10 @@ Information about options in `Settings.yml`. Note that not all options are descr
 
 Enable debug logging in the console. If you cannot figure out why something doesn't work, this might give you a better insight into what the plugin is doing and resolve it.
 
+### Ignore-Unknown-Materials
+
+Hide exceptions about materials not being supported by the plugin.
+
 ### Use-Regions
 
 Enables regions instead of per-world regeneration.
