@@ -18,7 +18,7 @@ All options are optional, if not provided their default values are used. At leas
 
 <a id="target-material" name="target-material" href="#target-material">`target-material`</a> The material of the block to regenerate, multiple presets can target the same material. That allows us to define different presets in more regions for the same block.
 
-The value has to be a valid block material.
+The value has to be a valid block material as after the 1.13 material flattening. Find a list of valid materials [here](https://github.com/CryptoMorin/XSeries/blob/master/src/main/java/com/cryptomorin/xseries/XMaterial.java).
 
 ```yml
 target-material: DIAMOND_ORE
