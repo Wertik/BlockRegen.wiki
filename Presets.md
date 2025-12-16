@@ -285,7 +285,8 @@ In order to get the correct node data to use for configuration, use the command 
 | `waterlogged` | `true`, `false` | waterlogged state | `>=1.13` |
 | `species` | `GENERIC`, `REDWOOD`, `BIRCH`, `JUNGLE`, `ACACIA`, `DARK_OAK` | tree species of wood | `<1.13` |
 | `inverted` | `true`, `false` | whether stairs are inverted or not | `<1.13` |
-| `flowerAmount` | integer `<0; max amount>`, max amount is 4 by default | `>=1.20` | 
+| `flowerAmount` | integer `<0; max amount>`, max amount is 4 by default | `>=1.20` |
+| `half` | `TOP`, `BOTTOM` | `>=1.13` |
 
 #### Skull textures
 
