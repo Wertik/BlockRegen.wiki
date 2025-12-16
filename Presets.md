@@ -225,13 +225,29 @@ drop-item:
 mine_diamond:
   target-material: diamond_ore
   regen-delay: 3
+  conditions-message: "You have to get stronger to mine this block..."
   conditions:
     tool:
       material: diamond_pickaxe
     placeholder: "%player_y% < 100"
 ```
+*if the player doesn't have a diamond pickaxe and isn't below 100, the message is sent to him*
+
+A placeholder -- `%condition%` contains a reasonable-enough representation of the conditions.
 
 [More about conditions](#conditions)
+
+<a id="preset.conditions-message" name="preset.conditions-message" href="#preset.conditions-message">`conditions-message`</a> A message to send when the conditions fail the check.
+
+```yml
+mine_diamond:
+  target-material: diamond_ore
+  regen-delay: 3
+  conditions:
+    tool:
+      material: diamond_pickaxe
+    placeholder: "%player_y% < 100"
+```
 
 ## General features
 
