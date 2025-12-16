@@ -93,7 +93,8 @@ Most enchantment plugins should be compatible with BlockRegen.
 Tested plugins & enchantments:
 - [EcoEnchants](https://www.spigotmc.org/resources/ecoenchants-%E2%AD%95-250-enchantments-%E2%9C%85-create-custom-enchants-%E2%9C%A8-essentials-cmi-support.79573/) AutoSmelt
 - [CrazyEnchantments](https://hangar.papermc.io/CrazyCrew/CrazyEnchantments) AutoSmelt
-- [AdvancedEnchantments](https://www.spigotmc.org/resources/1-17-1-21-4-%E2%AD%95-advancedenchantments-%E2%AD%90-500-custom-enchants-%E2%AD%90create-custom-enchantments-%E2%9C%85.43058/) - 3x3 mining, community tested
+- [AdvancedEnchantments](https://www.spigotmc.org/resources/1-17-1-21-4-%E2%AD%95-advancedenchantments-%E2%AD%90-500-custom-enchants-%E2%AD%90create-custom-enchantments-%E2%9C%85.43058/) - 3x3 mining (community tested)
+- [ExcellentEnchants](https://www.spigotmc.org/resources/excellentenchants-%E2%AD%90-75-vanilla-like-enchantments.61693/) - Smelter, Veinminer
 
 # VeinMiner
 
