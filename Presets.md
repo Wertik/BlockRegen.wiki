@@ -41,7 +41,20 @@ Blocks:
 ```
 *a preset that regenerated diamond ore through stone after 10 seconds and drops the default drops*
 
-`replace-block` The material to replace the block with when regenerating.
+Star expansion can be used to easily target blocks whose names end the same way.
+
+```yml
+target-material: *_ORE
+```
+*target all ores*
+
+This can be used while listing multiple materials as well.
+```yml
+target-material: *_ORE;STONE;COBBLESTONE
+```
+
+<a id="replace-block" name="replace-block" href="#replace-block">`replace-block`</a> The material to replace the block with when regenerating.
+
 ```yml
 replace-block: STONE
 ```
