@@ -7,10 +7,11 @@ Materials, drop items and conditions provided by other plugins have to contain a
 | Plugin | Prefix | Provided features |
 | -- | -- | -- |
 | MMOItems | `mmoitems` | materials, conditions |
-| Oraxen | `oraxen` | materials, items, conditions |
+| Oraxen | `oraxen` | materials, drops, conditions |
 | Nexo | `nexo` | materials, conditions |
-| ItemsAdder | `ia` | materials, items, conditions |
+| ItemsAdder | `ia` | materials, drops, conditions |
 | Jobs | `jobs` | condititons |
+| MythicMobs | `mythic` | drops |
 
 # MMOItems
 
@@ -30,6 +31,12 @@ MMOItems items can be used in [tool conditions](./Presets#conditions) with the k
 mmoitems/tool: 5
 ```
 
+# MythicMobs
+
+[Plugin page](https://mythiccraft.io/index.php?resources/mythicmobs.1/)
+
+MythicMobs items are supported in external drops with the prefix `mythic`. More [here](./Presets#external-drops).
+
 # Oraxen
 
 [Plugin page](https://oraxen.com/)
@@ -40,7 +47,7 @@ Custom Oraxen blocks are supported for block materials. To use them, prefix the 
 target-material: oraxen:caveblock
 ```
 
-Oraxen items are also supported for drop items. More [here](./Presets#external-drops)
+Oraxen items are also supported for drop items. More [here](./Presets#external-drops).
 
 Oraxen items can be used in [tool conditions](./Presets#conditions) with the key `oraxen/tool` and the item's id.
 
