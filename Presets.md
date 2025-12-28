@@ -133,7 +133,7 @@ jobs-check: Farmer;2
 
 <a id="particles" name="particles" href="#particles">`particles`</a> Particle to display when the block is broken.
 
-Valid options: `flame_crown`, `witch_spell`, `fireworks`
+Valid options: `flame_crown`, `witch_spell`, `fireworks`, `mystic_glare`, `sparkle_burst`
 
 ```yml
 particles: flame_crown
