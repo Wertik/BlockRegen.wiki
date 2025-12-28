@@ -85,6 +85,8 @@ Custom ItemsAdder blocks are supported for block materials. To use them, prefix 
 target-material: ia:myitems:red_block
 ```
 
+It's recommended to set `natural-break: false`. Default items from the block would be dropped otherwise.
+
 ItemsAdder items are also supported for drop items. More [here](./Presets#external-drops)
 
 ItemsAdder items can be used in [tool conditions](./Presets#conditions) with the key `ia/tool` and the item's id.
